@@ -12,6 +12,8 @@ class Student{
       
       System.out.println("Enter your USN: ");
       USN = sc.nextInt();
+
+      sc.close();
    }
    
    void display(){
@@ -24,5 +26,5 @@ class Student{
       sc.accept();
       sc.display();
    }
-   
+
 }

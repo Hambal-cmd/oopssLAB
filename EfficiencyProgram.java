@@ -42,7 +42,7 @@ class WindEnergy extends EnergySource {
     }
 }
 
-public class Lab2 {
+public class EfficiencyProgram {
     public static void main(String[] args) {
 
         EnergySource e1;
